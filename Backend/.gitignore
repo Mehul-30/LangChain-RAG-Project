@@ -1,0 +1,5 @@
+/node_modules/
+.env
+/faiss_store/
+package-lock.json
+/uploads/
